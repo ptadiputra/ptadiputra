@@ -50,7 +50,7 @@
 </a>
 </p>
 
---
+---
 
 <p align="center">
 ⭐ If you like my work, feel free to connect or hire me 🚀
