@@ -43,12 +43,8 @@
 ---
 
 ### Github Statistic
-<p align="left">
-<a href="https://github.com/ptadiputra">
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=ptadiputra&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=ptadiputra&layout=compact&langs_count=8&theme=algolia"/>
-</a>
-</p>
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ptadiputra&hide=java,html,css&theme=radical)](https://github.com/anuraghazra/github-readme-stats)
+[![Catalin's GitHub stats](https://github-readme-stats.vercel.app/api?username=ptadiputra&theme=radical)](https://github.com/anuraghazra/github-readme-stats)
 
 ---
 
